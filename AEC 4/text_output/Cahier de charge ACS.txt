@@ -1,0 +1,89 @@
+================================================================================
+DOCUMENT: Cahier de charge ACS.pdf
+================================================================================
+
+Number of pages: 3
+
+
+================================================================================
+--- Page 1 ---
+================================================================================
+
+Conception d’une feuille de route modulaire et opérationnelle pour accélérer la
+transformation Industrie 4.0 des unités de production multisectorielles : cas de l’ENAP
+au sein du Holding ACS
+Contexte
+Le Holding ACS à travers ses filiales regroupe plusieurs unités de production opérant
+dans des secteurs variés : peinture, détergent et cosmétique, plastique et
+caoutchouc, papier et carton, verre et abrasifs, ainsi que dispositifs médicaux.
+Aujourd’hui, ces unités fonctionnent majoritairement selon des modèles industriels
+classiques, avec des processus peu interconnectés, des données sous-exploitées et
+une réactivité limitée face aux aléas.
+Dans le cadre de sa stratégie de numérisation, le Holding ACS souhaite déployer les
+principes de l’Industrie 4.0 de manière transversale sur l’ensemble de ses sites, tout
+en respectant la spécificité de chaque métier.
+L’entreprise ENAP est une unité industrielle spécialisée dans la production de peintures
+(carrosserie, bâtiment et produits pâteux), étant un pilote de ACS Holding sur laquelle la
+problématique va se baser
+Problématique
+Comment concevoir une feuille de route opérationnelle et modulaire pour introduire
+l’Industrie 4.0 dans la diversité des unités du Holding ACS, en tenant compte de
+leurs maturités technologiques et de leurs contraintes réglementaires.
+Objectifs attendus
+Les participants devront proposer une solution (ou un ensemble de solutions) qui
+permette de :
+1- Diagnostiquer la maturité 4.0 de chaque type d’unité (peinture, détergent,
+plastique, etc.) et identifier les gisements de valeur prioritaires ;
+2- Sélectionner les technologies clés (IoT, jumeau numérique, IA, robotique
+collaborative, MES nouvelle génération, etc.) adaptées à chaque secteur,
+avec des cas d’usage concrets ;
+3- Proposer une architecture de connectivité et de gestion des données
+commune, tout en respectant la souveraineté et la sécurité industrielle ;
+4- Établir un plan de déploiement progressif, avec des indicateurs de
+performance (KPI) pour mesurer les gains en efficacité, qualité, flexibilité et
+maintenance prédictive ;
+5- Intégrer la dimension humaine : montée en compétences, acceptabilité,
+collaboration homme-machine ;
+
+================================================================================
+--- Page 2 ---
+================================================================================
+
+6- Prévoir un modèle économique viable (ROI, financement, partage des
+bénéfices entre unités).
+Tout en tenant compte des aspects suivants :
+1- Efficacité opérationnelle : optimiser la production en temps réel (maintenance
+prédictive, réduction des pannes, efficacité énergétique, gaspillages et temps
+d'arrêt) ;
+2- Interconnexion et transparence : tous les équipements, produits et systèmes
+communiquent (verticalement et horizontalement) pour offrir une vision globale
+et en temps réel de la chaîne de valeur ;
+3- Prise de décision décentralisée : des capteurs et systèmes cyber-physiques
+prennent des décisions autonomes de base (ex. : réacheminer une pièce vers
+une machine moins sollicitée) ;
+4- Réactivité et agilité : capacité à s'adapter rapidement aux aléas (panne,
+changement de fournisseur, pic de demande) grâce à une simulation et une
+planification dynamique ;
+5- Traçabilité et qualité renforcées : chaque produit peut être suivi de sa
+conception à son recyclage, avec une détection quasi immédiate des défauts.
+Livrables attendus
+- Un rapport synthétique détaillant la feuille de route, les technologies
+recommandées, les étapes de déploiement et les KPI ;
+- Une présentation orale avec un support visuel (type pitch deck) pour
+convaincre le comité de direction du Holding ACS ;
+- Une maquette ou démonstration d’un cas d’usage (simulation, prototype
+logiciel, etc.).
+Critères d’évaluation
+- Pertinence et adaptabilité de la solution aux différents métiers (prise en
+compte des spécificités) ;
+- Faisabilité technique et économique (réalisme des investissements et des
+délais) ;
+- Niveau d’innovation (usage original des technologies 4.0) ;
+- Robustesse de la démarche de déploiement (gestion du changement,
+acceptabilité) ;
+- Clarté et impact de la démonstration ou de la maquette.
+Ressources :
+● Rapport d’audit
+● Liste des équipements
+● Industrie 4.0 recommendation (c est un standard de l' application de l industrie 4.0
+dans usine pas obligatoire a suivre )

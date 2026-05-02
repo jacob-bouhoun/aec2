@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solutions DIY - ENAP Oued-Smar Industrie 4.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .nav-active { color: #10b981 !important; border-bottom: 3px solid #10b981; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <header class="gradient-bg text-white py-6 px-6 sticky top-0 z-50 shadow-xl">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-500 rounded-xl flex items-center justify-center text-xl font-bold">🚀</div>
+                        <div>
+                            <h1 class="text-xl font-bold">ENAP Oued-Smar - Industrie 4.0</h1>
+                            <p class="text-xs text-emerald-300">Hackathon AEC 2026</p>
+                        </div>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-6">
+                    <a href="index.html" class="text-sm text-slate-300 hover:text-white transition">Accueil</a>
+                    <a href="01-profil-enap.html" class="text-sm text-slate-300 hover:text-white transition">Profil ENAP</a>
+                    <div class="relative group">
+                        <span class="text-sm text-slate-300 cursor-pointer">Problèmes & Solutions ▾</span>
+                        <div class="absolute right-0 mt-2 w-56 bg-slate-800 rounded-xl shadow-2xl border border-slate-700 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                            <a href="02-probleme-1-donnees.html" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700 rounded-t-xl">Problème 1: Données</a>
+                            <a href="03-probleme-2-interconnexion.html" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700">Problème 2: Interconnexion</a>
+                            <a href="04-probleme-3-pesage.html" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700">Problème 3: Pesage</a>
+                            <a href="05-probleme-4-tracabilite.html" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700">Problème 4: Traçabilité</a>
+                            <a href="06-probleme-5-maintenance.html" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700 rounded-b-xl">Problème 5: Maintenance</a>
+                        </div>
+                    </div>
+                    <a href="07-solutions-diy.html" class="text-sm text-slate-300 hover:text-white transition nav-active">Solutions DIY</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex items-center gap-4 mb-8">
+            <a href="index.html" class="text-slate-500 hover:text-slate-700">← Retour à l'accueil</a>
+        </div>
+
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-extrabold text-slate-800 mb-4 flex items-center justify-center gap-3">
+                <span class="text-5xl">🛠️</span>
+                Solutions DIY (Applicables par Vous-même!)
+            </h2>
+            <p class="text-lg text-slate-600 max-w-3xl mx-auto">Liste des solutions que vous pouvez mettre en œuvre immédiatement, sans fournisseur externe ni investissement majeur. Ce sont les quick wins parfaits pour démarrer votre transformation Industrie 4.0!</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 mb-12">
+            <div class="card-hover bg-gradient-to-br from-emerald-50 to-teal-50 p-8 rounded-2xl border border-emerald-200">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-emerald-500 text-white rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">1</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-emerald-800 mb-3">Numériser les Fiches de Suivi (Simplement!)</h3>
+                        <p class="text-emerald-700 text-sm mb-4">Pas besoin de dashboard compliqué d'abord! Commencez par remplacer les fiches papier par des tableaux Excel/Google Sheets partagés en temps réel. Ajoutez des colonnes pour: date, lot, paramètres, opérateur.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">📊 Big Data (version simple)</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Coût: 0€</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Mise en œuvre: 1 jour</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-emerald-800 mb-2">Résultat Attendu:</h4>
+                            <ul class="text-emerald-700 text-sm space-y-1">
+                                <li>• Données consultables en quelques secondes</li>
+                                <li>• Impossible de perdre des fiches</li>
+                                <li>• Base pour le futur dashboard</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-hover bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-2xl border border-blue-200">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-blue-500 text-white rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">2</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Définir et Suivre les KPI (Même sur Excel!)</h3>
+                        <p class="text-blue-700 text-sm mb-4">Commencez par définir les KPI simples: Throughput par jour, Taux de rebuts, Temps de cycle par lot. Suivez-les chaque semaine dans un tableau partagé, avec des graphiques simples.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">📊 Information Transparency</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Coût: 0€</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Mise en œuvre: 2 jours</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-blue-800 mb-2">Résultat Attendu:</h4>
+                            <ul class="text-blue-700 text-sm space-y-1">
+                                <li>• Culture d'amélioration continue créée</li>
+                                <li>• Réactivité aux dérives de 4 semaines → 1 semaine</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-hover bg-gradient-to-br from-amber-50 to-orange-50 p-8 rounded-2xl border border-amber-200">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-amber-500 text-white rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">3</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-800 mb-3">Instructions de Pesage Visuelles (Pas Besoin de HMI!)</h3>
+                        <p class="text-amber-700 text-sm mb-4">Commencez par créer des instructions de pesage visuelles (imprimées ou sur tablette simple) avec photos étape par étape, doses claires, et codes couleurs pour chaque matière première.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">🤝 Technical Assistance</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Coût: ~€50 (impressions)</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Mise en œuvre: 1 semaine</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-amber-800 mb-2">Résultat Attendu:</h4>
+                            <ul class="text-amber-700 text-sm space-y-1">
+                                <li>• Erreurs de formulation réduites de 30-40%</li>
+                                <li>• Formation des nouveaux opérateurs plus rapide</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-hover bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl border border-purple-200">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-purple-500 text-white rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">4</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-purple-800 mb-3">Traçabilité Simple avec Carnets de Lot (Excel + QR Codes Gratuits)</h3>
+                        <p class="text-purple-700 text-sm mb-4">Commencez par créer un carnet de lot par lot produit, avec: Numéro de lot, Matières premières utilisées, Opérateurs, Dates, Paramètres. Générez des QR codes gratuits avec des outils en ligne (ex: QRCode Monkey).</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">🎯 Traceability</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Coût: 0€</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Mise en œuvre: 2 semaines</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-purple-800 mb-2">Résultat Attendu:</h4>
+                            <ul class="text-purple-700 text-sm space-y-1">
+                                <li>• Traçabilité possible en quelques minutes (pas heures)</li>
+                                <li>• Base pour le futur système de traçabilité complet</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-hover bg-gradient-to-br from-rose-50 to-red-50 p-8 rounded-2xl border border-rose-200">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-rose-500 text-white rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">5</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-rose-800 mb-3">Inspection Visuelle des Fuites d'Air Comprimé (Aucun Capteur Besoin!)</h3>
+                        <p class="text-rose-700 text-sm mb-4">Commencez par organiser une semaine d'inspection visuelle des fuites d'air comprimé: écoutez les sifflements, utilisez de l'eau savonneuse sur les raccords. Réparez les fuites immédiatement. C'est le gaspillage énergétique le plus simple à corriger!</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">🌐 IIoT (version simple)</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Coût: 0€ (sauf petits raccords)</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Mise en œuvre: 1 semaine</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-rose-800 mb-2">Résultat Attendu:</h4>
+                            <ul class="text-rose-700 text-sm space-y-1">
+                                <li>• Consommation d'air comprimé réduite de 5-10%</li>
+                                <li>• Économies immédiates sur la facture énergétique</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-hover bg-gradient-to-br from-cyan-50 to-teal-50 p-8 rounded-2xl border border-cyan-200 lg:col-span-2">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-cyan-500 text-white rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">6</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-800 mb-3">Réunion Hebdomadaire d'Amélioration Continue (Kaizen)</h3>
+                        <p class="text-cyan-700 text-sm mb-4">Commencez par organiser une réunion hebdomadaire de 30min avec les opérateurs, maintenance et managers: chaque semaine, discutez 1-2 problèmes, proposez des solutions, et implémentez-les la semaine suivante. C'est l'élément HUMAIN essentiel!</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">🤝 Humain-Centric</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Coût: 0€</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Mise en œuvre: Dès demain!</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-cyan-800 mb-2">Résultat Attendu:</h4>
+                            <ul class="text-cyan-700 text-sm space-y-1">
+                                <li>• Adoption des solutions future bien plus élevée (> 90%)</li>
+                                <li>• Résistance au changement réduite drastiquement</li>
+                                <li>• Culture d'amélioration continue ancrée dans l'entreprise</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+            <h3 class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
+                <span class="text-3xl">🎯</span>
+                Pour Commencer Dès Demain: Plan 1 Semaine
+            </h3>
+            <div class="grid md:grid-cols-5 gap-4">
+                <div class="p-4 bg-slate-50 rounded-xl text-center">
+                    <div class="text-xs text-slate-500 uppercase font-bold mb-2">Jour 1</div>
+                    <h4 class="font-bold text-slate-800 mb-1">Numériser fiches</h4>
+                    <p class="text-xs text-slate-600">Excel partagé</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl text-center">
+                    <div class="text-xs text-slate-500 uppercase font-bold mb-2">Jour 2</div>
+                    <h4 class="font-bold text-slate-800 mb-1">Définir KPI</h4>
+                    <p class="text-xs text-slate-600">Tableau suivi</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl text-center">
+                    <div class="text-xs text-slate-500 uppercase font-bold mb-2">Jour 3</div>
+                    <h4 class="font-bold text-slate-800 mb-1">Carnets lot</h4>
+                    <p class="text-xs text-slate-600">QR codes gratuits</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl text-center">
+                    <div class="text-xs text-slate-500 uppercase font-bold mb-2">Jour 4</div>
+                    <h4 class="font-bold text-slate-800 mb-1">Inspection fuites</h4>
+                    <p class="text-xs text-slate-600">Air comprimé</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl text-center">
+                    <div class="text-xs text-slate-500 uppercase font-bold mb-2">Jour 5</div>
+                    <h4 class="font-bold text-slate-800 mb-1">1ère réunion Kaizen</h4>
+                    <p class="text-xs text-slate-600">30min</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-800 text-slate-300 py-6 px-6 mt-12">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-sm">Rapport Hackathon AEC 2026 - ENAP Oued-Smar</p>
+            <p class="text-xs text-slate-500 mt-1">Généré le 02/05/2026</p>
+        </div>
+    </footer>
+</body>
+</html>

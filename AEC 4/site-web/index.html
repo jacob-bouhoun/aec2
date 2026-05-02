@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - ENAP Oued-Smar Industrie 4.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <header class="gradient-bg text-white py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="w-16 h-16 bg-emerald-500 rounded-2xl flex items-center justify-center text-3xl font-bold">🚀</div>
+                <div>
+                    <p class="text-emerald-300 text-sm font-semibold tracking-wider uppercase">Hackathon AEC 2026</p>
+                    <h1 class="text-4xl md:text-5xl font-extrabold">Feuille de Route Industrie 4.0</h1>
+                </div>
+            </div>
+            <h2 class="text-2xl md:text-3xl font-light text-slate-200 mb-4">ENAP Oued-Smar (Pilote ACS Holding)</h2>
+            <p class="text-slate-300 max-w-3xl text-lg mb-8">Site web structuré avec des pages séparées pour faciliter les corrections et la maintenance.</p>
+            <div class="flex items-center gap-6 flex-wrap">
+                <div class="bg-slate-800/60 px-6 py-3 rounded-xl border border-slate-700">
+                    <span class="text-3xl font-bold text-emerald-400">10</span>
+                    <span class="text-slate-300 text-sm block">Mois ROI</span>
+                </div>
+                <div class="bg-slate-800/60 px-6 py-3 rounded-xl border border-slate-700">
+                    <span class="text-3xl font-bold text-blue-400">+40%</span>
+                    <span class="text-slate-300 text-sm block">Throughput</span>
+                </div>
+                <div class="bg-slate-800/60 px-6 py-3 rounded-xl border border-slate-700">
+                    <span class="text-3xl font-bold text-amber-400">-50%</span>
+                    <span class="text-slate-300 text-sm block">Downtime</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold text-slate-800 mb-8">Navigation Rapide</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <a href="01-profil-enap.html" class="card-hover bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-4">🏢</div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">Profil ENAP</h3>
+                <p class="text-slate-600 text-sm">Informations générales, produits, infrastructure technique</p>
+            </a>
+            <a href="02-probleme-1-donnees.html" class="card-hover bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                <div class="w-14 h-14 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center text-3xl mb-4">📊</div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">Problème 1: Données</h3>
+                <p class="text-slate-600 text-sm">Aucune donnée numérique de production</p>
+            </a>
+            <a href="03-probleme-2-interconnexion.html" class="card-hover bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center text-3xl mb-4">🔗</div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">Problème 2: Interconnexion</h3>
+                <p class="text-slate-600 text-sm">Machines en îlots sans communication</p>
+            </a>
+            <a href="04-probleme-3-pesage.html" class="card-hover bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-3xl mb-4">🏭</div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">Problème 3: Pesage</h3>
+                <p class="text-slate-600 text-sm">Pesage entièrement manuel</p>
+            </a>
+            <a href="05-probleme-4-tracabilite.html" class="card-hover bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                <div class="w-14 h-14 bg-pink-100 text-pink-600 rounded-2xl flex items-center justify-center text-3xl mb-4">📦</div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">Problème 4: Traçabilité</h3>
+                <p class="text-slate-600 text-sm">Aucune traçabilité bout-en-bout</p>
+            </a>
+            <a href="06-probleme-5-maintenance.html" class="card-hover bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-3xl mb-4">🔧</div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">Problème 5: Maintenance</h3>
+                <p class="text-slate-600 text-sm">Maintenance corrective + risque obsolescence</p>
+            </a>
+            <a href="07-solutions-diy.html" class="card-hover bg-gradient-to-br from-emerald-50 to-teal-50 p-8 rounded-2xl shadow-lg border border-emerald-200">
+                <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-3xl mb-4">🛠️</div>
+                <h3 class="text-xl font-bold text-emerald-800 mb-2">Solutions DIY (Applicables par Vous-même!)</h3>
+                <p class="text-emerald-700 text-sm">Liste des solutions que vous pouvez mettre en œuvre immédiatement sans fournisseur externe</p>
+            </a>
+            <a href="08-traceabilite-demo.html" class="card-hover bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl shadow-lg border border-purple-200 lg:col-span-2">
+                <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-3xl mb-4">🎮</div>
+                <h3 class="text-xl font-bold text-purple-800 mb-2">Démo Traçabilité Lot + Simulation 3D</h3>
+                <p class="text-purple-700 text-sm">Prototype interactif: créez un lot, générez un QR code, validez les étapes, et visualisez le flux de production en 3D!</p>
+            </a>
+        </div>
+    </main>
+
+    <footer class="bg-slate-800 text-slate-300 py-6 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-sm">Rapport Hackathon AEC 2026 - ENAP Oued-Smar</p>
+            <p class="text-xs text-slate-500 mt-1">Généré le 02/05/2026</p>
+        </div>
+    </footer>
+</body>
+</html>

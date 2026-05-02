@@ -1,0 +1,263 @@
+================================================================================
+DOCUMENT: ENAP_Audit_Terrain (1).pdf
+================================================================================
+
+Number of pages: 8
+
+
+================================================================================
+--- Page 1 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+RAPPORT D'AUDIT TERRAIN
+Industrie 4.0 — Diagnostic Opérationnel
+ENAP — Entreprise Nationale des Peintures
+Unité de production de Oued-Smar, Alger
+Document à usage interne — Hackathon AEC
+Page
+
+================================================================================
+--- Page 2 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+1. Informations Générales
+Entreprise ENAP — Entreprise Nationale des Peintures
+Site audité Unité de Oued-Smar, Alger (1 des 2 unités algéroises)
+Type d'unité Atelier de production de peintures (industrielles & décoratives)
+Produits fabriqués Peintures carrosserie (solvant/laque), peintures bâtiment (phase aqueuse),
+produits pâteux (mastics, enduits)
+Volume de production 25 tonnes / jour (objectif)
+Certification qualité ISO 9001
+Temps de cycle 24 heures
+théorique
+2. Structure du Site
+Le site est organisé autour de trois entités principales couvrant l'ensemble du cycle de vie du
+produit :
+Magasin Matières Premières Zone de Production Magasin Produits Finis
+Gestion de l'amont : solvants, 3 ateliers distincts (carrosserie, Stockage et expédition des produits
+poudres, additifs, matières bâtiment, produits pâteux) + atelier conditionnés en boîtes de 0,8 kg à
+premières liquides et solides produits industriels 25 kg
+2.1 Segmentation par chimie de produit
+Segment Description Matières premières clés
+Carrosserie Peintures solvantées / laques Solvants, résines synthétiques,
+automobiles pigments
+Page
+
+================================================================================
+--- Page 3 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+Bâtiment Peintures aqueuses (vinylique, Eau, PVA, poudres, additifs
+satinée)
+Produits pâteux Mastics et enduits haute viscosité Liants, charges minérales,
+épaississants
+3. Flux de Fabrication Observé
+3.1 Ligne Carrosserie & Bâtiment (produits liquides)
+Le procédé suit la séquence suivante dans l'atelier industriel :
+Étape Opération Observations terrain Niveau d'auto.
+1 Pesage Entièrement manuel. L'agent saisit les Manuel
+doses sur un « buffet de pesage ».
+Aucune interface de guidage ni validation
+automatique. Risque élevé d'erreur
+humaine sur les formulations.
+2 Mélange / Dispersion Utilisation de mélangeurs/malaxeurs. Semi-auto
+Intervention humaine pour le transfert
+des cuves entre étapes. Paramètres non
+centralisés.
+3 Broyage Automatisé (logique câblée). Paramètres Auto (obsolète)
+surveillés : température (consigne 60°C),
+ampérage, tours/minute. Technologie
+ancienne, non programmable. Migration
+Profibus→Profinet envisagée.
+4 Transfert & Dilution Pompage vers 4 cuves de finition avec Semi-auto
+afficheurs numériques de contrôle
+volumétrique. Station de lavage des
+cuves pour éviter les contaminations
+inter-lots.
+5 Contrôle Qualité Validation par le laboratoire avant Manuel
+conditionnement. Étape bloquante —
+libération du lot peut prendre plusieurs
+heures.
+6 Filtration Double filtration : filtre standard + filtre Auto
+rotatif pour garantir la pureté avant mise
+en pot.
+7 Conditionnement Coexistence de 3 systèmes : manuel, Mixte — Non
+semi-automatique et automatique. connecté
+Formats : 0,8 kg à 25 kg. Énergie :
+pneumatique (compresseur). NON
+connecté à la salle de contrôle.
+3.2 Ligne Produits Pâteux (mastics & enduits)
+• Processus intégré dans une seule machine fermée (type pétrin industriel).
+Page
+
+================================================================================
+--- Page 4 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+• Les cuves sont introduites, fermées, puis les ingrédients sont ajoutés — le produit fini
+ressort directement.
+• Extraction par presse hydraulique : la haute viscosité impose d'utiliser une presse pour
+acheminer le produit vers la conditionneuse via une tuyauterie dédiée.
+• Même logique de conditionnement que les lignes liquides.
+4. Niveau d'Automatisation et Systèmes Existants
+4.1 État global
+Dimension État observé Statut
+Niveau global d'automatisation ~90% des machines en automatisation 3.0 PARTIEL
+Système de supervision SCADA Movicon — plusieurs salles de PARTIEL
+contrôle isolées
+Technologie PLC Siemens S7-300 / S7-400 / S7-1200 / OK
+S7-1500
+Communication industrielle Profibus (obsolète) — migration Profinet KO
+envisagée
+Capteurs process Présents sur broyeurs (T°, ampère, tr/min) — PARTIEL
+couverture partielle
+Traçabilité de production Partielle — non intégrée bout-en-bout KO
+Interconnexion des machines Chaque salle de contrôle fonctionne en îlot KO
+isolé
+Données de production Absentes — données sur papier uniquement KO
+centralisées
+4.2 Infrastructure IT/OT
+• Réseau disponible dans l'atelier : Oui
+• Accès internet disponible en zone de production : Oui
+• Automates présents mais non interconnectés entre eux
+• Ajout de capteurs ou passerelles : souhaité et techniquement possible
+• Contrainte majeure : environnement industriel difficile (poussière, béton, conditions
+physiques) limitant l'installation d'infrastructures IT classiques
+4.3 Systèmes d'information existants
+Système Données disponibles Limites identifiées
+Page
+
+================================================================================
+--- Page 5 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+ERP Données de gestion uniquement (planification, Aucune donnée de production. Pas de
+achats). Historique disponible. lien avec le flux physique.
+SCADA (Movicon) Supervision locale par atelier. Données Pas de consolidation centralisée.
+machine par ilot. Chaque salle est isolée.
+GMAO Enregistrement des interventions de KPI non structurés. Temps de
+maintenance. Plan préventif formalisé. réparation non définis.
+MES / Traçabilité Absent Aucune donnée de production temps
+réel.
+Données papier Fiches de suivi de production, quantités, Non exploitables numériquement.
+paramètres clés saisis manuellement. Risque de perte et d'erreurs.
+5. Maintenance et Fiabilité
+5.1 Stratégie de maintenance
+• Type dominant : Mixte (préventive + corrective)
+• Plan de maintenance formalisé : Oui
+• Enregistrement des interventions via GMAO
+• Maintenance généralement effectuée en fin d'année — temps de réparation non défini
+précisément
+5.2 Criticité des équipements
+Toutes les machines sont stratégiques — la production fonctionne en chaîne.
+Équipement Impact d'une panne Criticité
+Broyeur Arrêt total de la production — machine en CRITIQUE
+goulot d'étranglement
+Pompes de transfert Blocage du flux entre les cuves — toute la CRITIQUE
+chaîne s'arrête
+Compresseurs (pneumatique) 80% du conditionnement dépend de l'air CRITIQUE
+comprimé
+Chaudières Chauffage des réacteurs — indispensable ELEVÉE
+au process
+Système de refroidissement Contrôle de température des réacteurs ELEVÉE
+exothermiques
+5.3 Gestion des pièces de rechange — Risque majeur identifié
+Risques identifiés :
+• Forte dépendance aux fournisseurs étrangers pour les pièces critiques
+Page
+
+================================================================================
+--- Page 6 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+• Certaines machines utilisent des pièces anciennes qui ne sont plus disponibles sur le marché
+(obsolescence)
+• Si un fournisseur arrête une gamme, toute la ligne doit être adaptée
+• Un stock de sécurité est maintenu mais les achats doivent être anticipés longtemps à
+l'avance
+6. Ressources Humaines et Organisation
+• Les machines sont semi-automatiques — les opérateurs interviennent encore
+manuellement dans de nombreuses étapes
+• Utilisation de chronomètres et documents papier pour le suivi de production
+• Globalement, le mode de travail reste majoritairement manuel
+• En cas de digitalisation, une formation du personnel sera obligatoire
+• KPI de production : suivi mensuel, non structuré, sans critères précis définis
+7. Sécurité, Environnement et Conformité
+7.1 Constats sécurité
+Points négatifs observés Points positifs observés
+• Absence de signalisation dans les ateliers • Station de traitement des eaux usées
+• Zones de circulation et de danger non installée
+délimitées • Déchets dangereux (peinture) envoyés à
+• Aucun affichage de consignes de sécurité une société spécialisée
+visible • Certification ISO 9001 obtenue version
+• EPI incomplets : combinaison en tissu 2015
+uniquement, pas de casque • Conformité aux normes Oued El Harrach
+• Absence de zones ATEX ou salles (traitement eaux)
+propres balisées
+8. Synthèse des Problèmes Identifiés
+Domaine Problème identifié Priorité
+Page
+
+================================================================================
+--- Page 7 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+Données de production Aucune donnée de production numérique — tout est HAUTE
+sur papier. Impossible de piloter, d'analyser ou
+d'optimiser.
+Interconnexion Chaque machine / atelier fonctionne en îlot. Pas de HAUTE
+vision globale du flux en temps réel.
+Traçabilité La traçabilité du produit du début à la fin de la HAUTE
+production est inexistante de façon numérique.
+Conditionnement isolé Le conditionnement (80% pneumatique) n'est pas HAUTE
+connecté à la supervision centrale.
+Pesage manuel Risque d'erreur humaine sur les formulations — HAUTE
+aucun guidage automatique.
+KPI non définis Suivi mensuel sans indicateurs précis — réactivité MOYENNE
+quasi nulle aux dérives.
+Obsolescence technologique Logique câblée sur broyeurs, Profibus obsolète, MOYENNE
+interfaces de communication vieillissantes.
+Pièces de rechange Forte dépendance étrangère, risque d'obsolescence MOYENNE
+matérielle.
+Compétences numériques Les opérateurs travaillent encore au chronomètre — BASSE
+formation nécessaire.
+9. Pistes d'Amélioration Identifiées sur Site
+Les équipes terrain ont elles-mêmes exprimé les orientations suivantes lors de la visite :
+• Système de pesage guidé semi-automatique : guidage visuel jusqu'à la dose cible,
+arrêt automatique à l'atteinte du poids — élimination des erreurs de dosage.
+• Migration Profibus → Profinet sur les équipements de broyage (compatible avec la
+gamme Siemens existante).
+• Ajout de capteurs laser / compteurs sur la ligne de conditionnement pour remonter
+les informations vers un PC central.
+• Consolidation vers une seule salle de contrôle centrale (objectif exprimé par la
+direction).
+• Approche par transition progressive (système parallèle semi-automatique) — ne
+pas tout remplacer d'un coup.
+• Automatisation complète de la séquence de démarrage du système de traitement
+des eaux.
+10. Conclusion
+Page
+
+================================================================================
+--- Page 8 ---
+================================================================================
+
+ENAP Oued-Smar | Rapport d'Audit Terrain I4.0 | Confidentiel
+L'ENAP Oued-Smar présente un niveau d'automatisation physique avancé (~90% des
+machines), mais souffre d'une absence totale de numérisation des données de production
+et d'interconnexion entre ses équipements.
+Chaque atelier fonctionne en îlot. Les données existent au niveau des capteurs mais ne
+remontent dans aucun système centralisé. La traçabilité, le pilotage en temps réel et la prise
+de décision basée sur les données sont aujourd'hui impossibles.
+L'ensemble des conditions sont réunies pour engager une transformation vers
+l'Industrie 4.0 : infrastructure réseau disponible, automates Siemens compatibles,
+volonté exprimée par les équipes. Il manque la couche logicielle, la connectivité et la
+stratégie de données.
+Page
